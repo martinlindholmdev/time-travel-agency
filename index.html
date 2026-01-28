@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Travel Agency</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <!-- Chose <h1> as logo (text-based, no image needed)
+           Chose <a> directly in <nav> instead of <ul><li> for simplicity
+           (ul/li has default bullets, padding, margins that need resetting)
+           Using href="#id" to link to sections on same page
+           Used # as a placeholder until actual pages are built -->
+      <h1>Déjà Vu Travel</h1>
+
+      <nav>
+        <a href="#hero">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Eras</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <!-- Hero: Main intro section (not part of header)
+             Using h2 because h1 is reserved for site title
+             Simple structure: headline, tagline, call-to-action button
+             Will center with CSS later -->
+        <h2>Visit the Past. Spoil the Future.</h2>
+        <p>5-star reviews from customers who haven't booked yet.</p>
+        <a href="#services">Start Your Journey</a>
+      </section>
+
+      <section id="services">
+        <!-- Services: Flexbox for horizontal card layout
+             Using divs instead of ul/li for simpler styling
+             h2 for section title, h3 for each service (hierarchy) -->
+        <h2>Choose Your Era</h2>
+
+        <div class="services">
+          <div class="service">
+            <h3>Jurassic Safari</h3>
+            <p>Pet a T-Rex. What could go wrong?</p>
+          </div>
+
+          <div class="service">
+            <h3>1920s Jazz Age</h3>
+            <p>Bootleg gin, swing dancing, zero Wi-Fi.</p>
+          </div>
+
+          <div class="service">
+            <h3>Neo Tokyo 2150</h3>
+            <p>Flying cars and ramen. The future is delicious.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <!-- Gallery: CSS Grid for 9 images
+             Using same pattern as grid exercis -->
+        <h2>Explore Destinations</h2>
+
+        <div class="gallery">
+          <div class="gallery-item">
+            <img src="https://picsum.photos/400" alt="Era 1" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/401" alt="Era 2" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/402" alt="Era 3" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/403" alt="Era 4" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/404" alt="Era 5" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/405" alt="Era 6" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/406" alt="Era 7" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/407" alt="Era 8" />
+          </div>
+          <div class="gallery-item">
+            <img src="https://picsum.photos/408" alt="Era 9" />
+          </div>
+        </div>
+      </section>
+
+      <footer id="contact">
+        <!-- Footer: Combined contact and footer into one section
+         Used id="contact" to match nav link
+         Kept simple due to time - could expand with contact form later -->
+        <p class="tagline">Paradoxes are your responsibility.</p>
+        <p>Contact: travel@dejavutravel.com</p>
+        <p>Phone: +1 (555) TIME-NOW</p>
+        <p>© 2026 Déjà Vu Travel</p>
+      </footer>
+    </main>
+  </body>
+</html>

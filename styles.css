@@ -1,0 +1,220 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* ========== SPACE THEME COLORS ========== */
+
+/* CSS Variables (Custom Properties) defined in :root
+   :root targets the html element - variables available everywhere
+   var(--name) used to reference these values throughout CSS
+   Makes it easy to change colors in one place
+   Dark theme with neon accents for space/time travel vibe */
+
+:root {
+  --dark: #0a0a1a;
+  --purple: #6b5ce7;
+  --cyan: #00d4ff;
+  --white: #f0f0f0;
+}
+
+/* ========== BASE STYLES ========== */
+
+/* Reset default browser margins/padding
+   border-box makes width include padding */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--dark);
+  color: var(--white);
+}
+
+/* ========== HEADER ========== */
+
+/* Flexbox: logo left, nav right
+   space-between pushes them to opposite ends
+   align-items centers them vertically
+   padding adds breathing room
+   removed default underline on links */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-color: var(--dark);
+}
+
+header h1 {
+  color: white;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+/* ========== HERO ========== */
+
+/* Simple centered text section
+   text-align centers all content
+   padding adds space around content */
+
+#hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: linear-gradient(
+    135deg,
+    var(--dark) 0%,
+    #1a1a3e 50%,
+    var(--purple) 100%
+  );
+}
+
+#hero h2 {
+  margin-bottom: 1rem;
+}
+
+#hero p {
+  margin-bottom: 2rem;
+}
+
+#hero a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--purple);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 5px;
+  box-shadow:
+    0 0 15px var(--cyan),
+    0 0 30px var(--purple);
+  transition: box-shadow 0.3s ease;
+}
+
+#hero a:hover {
+  box-shadow:
+    0 0 25px var(--cyan),
+    0 0 50px var(--purple);
+}
+
+/* ========== SERVICES ========== */
+
+/* Flexbox: cards in a row
+   justify-content: center keeps them grouped
+   gap adds space between cards
+   flex-wrap allows cards to wrap on small screens */
+
+#services {
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: var(--dark);
+}
+
+#services h2 {
+  margin-bottom: 2rem;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.service {
+  padding: 2rem;
+  background-color: #1a1a2e;
+  color: var(--white);
+  width: 300px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid var(--purple);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service h3 {
+  background-color: var();
+  color: var(--cyan);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.service p {
+  color: #b0b0b0;
+}
+
+.service:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(107, 92, 231, 0.4);
+}
+
+/* ========== GALLERY ========== */
+
+/* CSS Grid: 3 columns of images
+   repeat(3, 1fr) creates 3 equal columns
+   gap adds space between images
+   Same pattern as grid exercise */
+
+#gallery {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+#gallery h2 {
+  margin-bottom: 2rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px var(--purple);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, var(--purple) 0%, var(--dark) 100%);
+  color: var(--white);
+  gap: 0.5rem;
+}
+
+footer .tagline {
+  font-style: italic;
+  color: var(--cyan);
+  padding: 1rem;
+}
+
+@media (max-width: 600px) {
+  .services {
+    flex-direction: column;
+    align-items: center;
+  }
+  .gallery-item {
+    grid-template-columns: 1fr;
+  }
+}
